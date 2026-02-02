@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# VS Code
+.vscode/
+
+# Data
+# Exclude large data files, keep raw if small or instructions say download
+# For this project, we have a download script, so we can ignore big csvs
+# But we might want to keep processed for the dashboard demo if small enough
+# data/raw/
+# data/processed/
+# Let's ignore all csvs to be safe and clean, or just big ones.
+# Superstore is ~2MB? 
+# I will include data for now so the repo works out of the box, unless it's huge. 
+# Actually, standard practice is to ignore data.
+data/
